@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Optimizer - Prank Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(45deg, #00d2ff, #3a7bd5, #00f2fe, #4facfe);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Обновленная "тесная" карточка с лучшей контрастностью */
+        .card {
+            background: rgba(15, 30, 45, 0.5); /* Темнее, чтобы не резало глаза */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 30px; /* Уменьшенные отступы */
+            width: 440px;  /* Более узкая коробочка */
+            max-width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            animation: float 5s ease-in-out infinite;
+            position: relative;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .title {
+            font-size: 26px; /* Чуть компактнее */
+            font-weight: 600;
+            margin-bottom: 8px;
+            background: linear-gradient(to right, #fff, #a1ffce);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 15px;
+            line-height: 1.4;
+            border-left: 3px solid #a1ffce;
+            padding-left: 12px;
+        }
+
+        .warning-box {
+            background: rgba(255, 180, 0, 0.1);
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 15px;
+            font-size: 13px;
+            border: 1px solid rgba(255, 180, 0, 0.2);
+            color: #ffd666;
+        }
+
+        .section {
+            margin-top: 15px;
+            line-height: 1.4;
+            font-size: 14px;
+        }
+
+        .section h3 {
+            margin-bottom: 5px;
+            font-size: 16px;
+            color: #a1ffce;
+        }
+
+        .download-area {
+            margin-top: 25px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            background: linear-gradient(90deg, #00f2fe, #4facfe);
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.02);
+            filter: brightness(1.1);
+        }
+
+        .footer-note {
+            opacity: 0.6;
+            font-size: 11px;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        .blob {
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            background: rgba(0, 210, 255, 0.2);
+            filter: blur(60px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        @media (max-width: 500px) {
+            .card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="blob" style="top: -50px; left: -50px;"></div>
+<div class="blob" style="bottom: -50px; right: -50px; background: rgba(161, 255, 206, 0.2);"></div>
+
+<div class="card">
+    <div class="title">System Optimizer Ultra</div>
+    
+    <div class="subtitle">
+        Программа-шутка для пранков.
+    </div>
+
+    <div class="warning-box">
+        ⚠️ Не держите запущенной долго, чтобы старые ПК не зависали. Используйте с умом!
+    </div>
+
+    <div class="section">
+        <h3>Инструкция:</h3>
+        Блокирует системные кнопки. Закрывается клавишей <b>2</b>. Если всё зависло — делайте <b>перезагрузку (Alt + Ctrl + Del)</b>.
+    </div>
+
+    <div class="section">
+        <h3>Стоит ли?</h3>
+        Только для шуток. Помните, что это имитация вируса.
+    </div>
+
+    <div class="download-area">
+        <button onclick="confirmDownload()">Скачать (595 KB)</button>
+        <div class="footer-note">Windows | Язык: Zig ⚡</div>
+    </div>
+</div>
+
+<script>
+    function confirmDownload() {
+        const check = confirm("Это вирус-пранк. Вы уверены, что хотите его скачать?");
+        if (check) {
+            // Теперь имя файла в точности совпадает с твоим (System Optimizer.rar)
+            window.location.href = "System Optimizer.rar";
+        }
+    }
+</script>
+
+</body>
+</html>
